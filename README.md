@@ -6,7 +6,7 @@ To use it, run `python main.py` and choose from the menu: add a task, show all t
 
 My purpose was to learn how to insert, read, modify, delete and query data in a cloud database, and how to receive real-time notifications. These are skills I need for the educational applications I plan to build.
 
-\[Software Demo Video](http://youtube.link.goes.here)
+\[Software Demo Video](https://youtu.be/Ng3-4teZyx4)
 
 \# Cloud Database
 
